@@ -217,11 +217,10 @@ Items under review for this preliminary datasheet. Each will be resolved
 or removed in a later revision.
 
 1. **Liberty pump voltage.** The source specifies the external pump supply `VPUMP` at 4.0 to 5.5 V. The Liberty files, taken unchanged from the source, declare `VPUMP` at 2.8 to 3.7 V in most corners (5.5 V in the reference-macro files at VDDA = 5.5 V). This appears to be the internal boost level used when the model was built, not the operating range. No timing arc depends on `VPUMP`, so STA results are unaffected. Design to the 4.0 to 5.5 V operating condition. A multi-voltage checker may report a mismatch on this pin, which can be waived. To be confirmed before release.
-2. **SFDR.** Not in the source tables. Add a measurement or leave it out.
-3. **Conversion power.** Derived from simulated rail currents. Confirm against a measured value, or keep the derived label.
-4. **Charge pump: to be released.** The source names the s8pump boost pump as the typical external pump, and it has no public CF cell. The pump voltage and current spec will be released in a later revision.
-5. **Reference settling wording.** The source says the reference buffer settles within 40% of "the ADC clock frequency", and it uses 6 pF where the table uses 6.4 pF. Confirm the intended timing and load.
-6. **Linearity with the internal boost bypassed at 5 V.** The source reports that bypassing the pump at 5 V degraded linearity on earlier silicon, where the pump enable could not be controlled separately. It expects the cause to be crosstalk and says the `en_pump_lv` option needs to be verified in silicon.
+2. **Conversion power.** Derived from simulated rail currents. Confirm against a measured value, or keep the derived label.
+3. **Charge pump: to be released.** The source names the s8pump boost pump as the typical external pump, and it has no public CF cell. The pump voltage and current spec will be released in a later revision.
+4. **Reference settling wording.** The source says the reference buffer settles within 40% of "the ADC clock frequency", and it uses 6 pF where the table uses 6.4 pF. Confirm the intended timing and load.
+5. **Linearity with the internal boost bypassed at 5 V.** The source reports that bypassing the pump at 5 V degraded linearity on earlier silicon, where the pump enable could not be controlled separately. It expects the cause to be crosstalk and says the `en_pump_lv` option needs to be verified in silicon.
 
 ## Revision History
 
