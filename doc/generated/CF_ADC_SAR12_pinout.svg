@@ -1,120 +1,199 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="542" height="1174" viewBox="0 0 542 1174">
+<svg xmlns="http://www.w3.org/2000/svg" width="542" height="764" viewBox="0 0 542 764">
 <rect width="100%" height="100%" fill="white"/>
 <text x="271" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#111">CF_ADC_SAR12</text>
-<rect x="166" y="48" width="210" height="1054" fill="#f7f7f7" stroke="#222" stroke-width="1.5"/>
-<text x="271" y="580" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333">CF_ADC_SAR12</text>
+<rect x="166" y="48" width="210" height="614" fill="#f7f7f7" stroke="#222" stroke-width="1.5"/>
+<text x="271" y="360" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333">CF_ADC_SAR12</text>
 <line x1="166" y1="69" x2="148" y2="69" stroke="#222" stroke-width="1.25"/>
+<polygon points="159.5,69 154.5,66.5 154.5,71.5" fill="#222"/>
 <text x="142" y="73" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">en_pump_lv</text>
 <line x1="166" y1="91" x2="148" y2="91" stroke="#222" stroke-width="1.25"/>
+<polygon points="159.5,91 154.5,88.5 154.5,93.5" fill="#222"/>
 <text x="142" y="95" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sample_width[9:0]</text>
 <line x1="166" y1="113" x2="148" y2="113" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="117" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vreflo</text>
+<polygon points="159.5,113 154.5,110.5 154.5,115.5" fill="#222"/>
+<text x="142" y="117" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">resolution[1:0]</text>
 <line x1="166" y1="135" x2="148" y2="135" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="139" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">resolution[1:0]</text>
+<polygon points="159.5,135 154.5,132.5 154.5,137.5" fill="#222"/>
+<text x="142" y="139" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">scan_test_mode</text>
 <line x1="166" y1="157" x2="148" y2="157" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="161" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">scan_test_mode</text>
+<polygon points="159.5,157 154.5,154.5 154.5,159.5" fill="#222"/>
+<text x="142" y="161" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_scanin</text>
 <line x1="166" y1="179" x2="148" y2="179" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="183" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_scanin</text>
+<polygon points="159.5,179 154.5,176.5 154.5,181.5" fill="#222"/>
+<text x="142" y="183" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_scanen</text>
 <line x1="166" y1="201" x2="148" y2="201" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="205" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_scanen</text>
+<polygon points="159.5,201 154.5,198.5 154.5,203.5" fill="#222"/>
+<text x="142" y="205" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sel_csel_dft[3:0]</text>
 <line x1="166" y1="223" x2="148" y2="223" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="227" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sel_csel_dft[3:0]</text>
+<polygon points="159.5,223 154.5,220.5 154.5,225.5" fill="#222"/>
+<text x="142" y="227" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">hiz</text>
 <line x1="166" y1="245" x2="148" y2="245" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="249" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">hiz</text>
+<polygon points="159.5,245 154.5,242.5 154.5,247.5" fill="#222"/>
+<text x="142" y="249" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sof</text>
 <line x1="166" y1="267" x2="148" y2="267" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="271" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sof</text>
+<polygon points="159.5,267 154.5,264.5 154.5,269.5" fill="#222"/>
+<text x="142" y="271" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_sea</text>
 <line x1="166" y1="289" x2="148" y2="289" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="293" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_sea</text>
+<polygon points="159.5,289 154.5,286.5 154.5,291.5" fill="#222"/>
+<text x="142" y="293" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">reset_n</text>
 <line x1="166" y1="311" x2="148" y2="311" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="315" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">reset_n</text>
+<polygon points="159.5,311 154.5,308.5 154.5,313.5" fill="#222"/>
+<text x="142" y="315" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">iso_en</text>
 <line x1="166" y1="333" x2="148" y2="333" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="337" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">iso_en</text>
+<polygon points="159.5,333 154.5,330.5 154.5,335.5" fill="#222"/>
+<text x="142" y="337" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">next</text>
 <line x1="166" y1="355" x2="148" y2="355" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="359" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">next</text>
+<polygon points="159.5,355 154.5,352.5 154.5,357.5" fill="#222"/>
+<text x="142" y="359" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vinp</text>
 <line x1="166" y1="377" x2="148" y2="377" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="381" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vinp</text>
+<polygon points="159.5,377 154.5,374.5 154.5,379.5" fill="#222"/>
+<text x="142" y="381" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vinm</text>
 <line x1="166" y1="399" x2="148" y2="399" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="403" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vinm</text>
+<polygon points="159.5,399 154.5,396.5 154.5,401.5" fill="#222"/>
+<text x="142" y="403" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vrefhi</text>
 <line x1="166" y1="421" x2="148" y2="421" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="425" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vrefhi</text>
+<polygon points="159.5,421 154.5,418.5 154.5,423.5" fill="#222"/>
+<text x="142" y="425" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">trimunit</text>
 <line x1="166" y1="443" x2="148" y2="443" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="447" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vssa_q</text>
+<polygon points="159.5,443 154.5,440.5 154.5,445.5" fill="#222"/>
+<text x="142" y="447" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">refby2</text>
 <line x1="166" y1="465" x2="148" y2="465" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="469" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_inp</text>
+<polygon points="159.5,465 154.5,462.5 154.5,467.5" fill="#222"/>
+<text x="142" y="469" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">cap_trim[2:0]</text>
 <line x1="166" y1="487" x2="148" y2="487" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="491" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_inm</text>
+<polygon points="159.5,487 154.5,484.5 154.5,489.5" fill="#222"/>
+<text x="142" y="491" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">pumpclk</text>
 <line x1="166" y1="509" x2="148" y2="509" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="513" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_op</text>
+<polygon points="159.5,509 154.5,506.5 154.5,511.5" fill="#222"/>
+<text x="142" y="513" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">pd</text>
 <line x1="166" y1="531" x2="148" y2="531" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="535" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_om</text>
+<polygon points="159.5,531 154.5,528.5 154.5,533.5" fill="#222"/>
+<text x="142" y="535" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">pd_ana</text>
 <line x1="166" y1="553" x2="148" y2="553" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="557" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">trimunit</text>
+<polygon points="159.5,553 154.5,550.5 154.5,555.5" fill="#222"/>
+<text x="142" y="557" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">refclk</text>
 <line x1="166" y1="575" x2="148" y2="575" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="579" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpwr_lv_int</text>
+<polygon points="159.5,575 154.5,572.5 154.5,577.5" fill="#222"/>
+<text x="142" y="579" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_inc[3:0]</text>
 <line x1="166" y1="597" x2="148" y2="597" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="601" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vdda_q</text>
+<polygon points="159.5,597 154.5,594.5 154.5,599.5" fill="#222"/>
+<text x="142" y="601" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_outc[2:0]</text>
 <line x1="166" y1="619" x2="148" y2="619" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="623" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">VPUMP</text>
+<polygon points="159.5,619 154.5,616.5 154.5,621.5" fill="#222"/>
+<text x="142" y="623" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">icont_lv[1:0]</text>
 <line x1="166" y1="641" x2="148" y2="641" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="645" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vboost</text>
-<line x1="166" y1="663" x2="148" y2="663" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="667" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">refby2</text>
-<line x1="166" y1="685" x2="148" y2="685" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="689" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">cap_trim[2:0]</text>
-<line x1="166" y1="707" x2="148" y2="707" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="711" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">pumpclk</text>
-<line x1="166" y1="729" x2="148" y2="729" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="733" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">pd</text>
-<line x1="166" y1="751" x2="148" y2="751" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="755" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">pd_ana</text>
-<line x1="166" y1="773" x2="148" y2="773" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="777" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">refclk</text>
-<line x1="166" y1="795" x2="148" y2="795" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="799" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_inc[3:0]</text>
-<line x1="166" y1="817" x2="148" y2="817" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="821" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_outc[2:0]</text>
-<line x1="166" y1="839" x2="148" y2="839" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="843" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vccd_q</text>
-<line x1="166" y1="861" x2="148" y2="861" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="865" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpwr_int</text>
-<line x1="166" y1="883" x2="148" y2="883" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="887" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpwrd_int</text>
-<line x1="166" y1="905" x2="148" y2="905" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="909" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">icont_lv[1:0]</text>
-<line x1="166" y1="927" x2="148" y2="927" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="931" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vsub_vic</text>
-<line x1="166" y1="949" x2="148" y2="949" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="953" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vsub_agr</text>
-<line x1="166" y1="971" x2="148" y2="971" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="975" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dly_inc</text>
-<line x1="166" y1="993" x2="148" y2="993" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="997" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dcen</text>
-<line x1="166" y1="1015" x2="148" y2="1015" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="1019" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibiasin</text>
-<line x1="166" y1="1037" x2="148" y2="1037" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="1041" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibias2p5u</text>
-<line x1="166" y1="1059" x2="148" y2="1059" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="1063" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibias2p5u_1</text>
-<line x1="166" y1="1081" x2="148" y2="1081" stroke="#222" stroke-width="1.25"/>
-<text x="142" y="1085" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">enable_hv</text>
+<polygon points="159.5,641 154.5,638.5 154.5,643.5" fill="#222"/>
+<text x="142" y="645" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dly_inc</text>
+<line x1="376" y1="80" x2="394" y2="80" stroke="#222" stroke-width="1.25"/>
+<polygon points="382.5,80 387.5,77.5 387.5,82.5" fill="#222"/>
+<text x="400" y="84" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dcen</text>
+<line x1="376" y1="102" x2="394" y2="102" stroke="#222" stroke-width="1.25"/>
+<polygon points="382.5,102 387.5,99.5 387.5,104.5" fill="#222"/>
+<text x="400" y="106" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibias2p5u</text>
+<line x1="376" y1="124" x2="394" y2="124" stroke="#222" stroke-width="1.25"/>
+<polygon points="382.5,124 387.5,121.5 387.5,126.5" fill="#222"/>
+<text x="400" y="128" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibias2p5u_1</text>
+<line x1="376" y1="146" x2="394" y2="146" stroke="#222" stroke-width="1.25"/>
+<polygon points="382.5,146 387.5,143.5 387.5,148.5" fill="#222"/>
+<text x="400" y="150" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">enable_hv</text>
+<line x1="376" y1="168" x2="394" y2="168" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,168 383.5,165.5 383.5,170.5" fill="#222"/>
+<polygon points="391.5,168 386.5,165.5 386.5,170.5" fill="#222"/>
+<text x="400" y="172" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vreflo</text>
+<line x1="376" y1="190" x2="394" y2="190" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,190 383.5,187.5 383.5,192.5" fill="#222"/>
+<polygon points="391.5,190 386.5,187.5 386.5,192.5" fill="#222"/>
+<text x="400" y="194" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vssa_q</text>
+<line x1="376" y1="212" x2="394" y2="212" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,212 383.5,209.5 383.5,214.5" fill="#222"/>
+<polygon points="391.5,212 386.5,209.5 386.5,214.5" fill="#222"/>
+<text x="400" y="216" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_inp</text>
+<line x1="376" y1="234" x2="394" y2="234" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,234 383.5,231.5 383.5,236.5" fill="#222"/>
+<polygon points="391.5,234 386.5,231.5 386.5,236.5" fill="#222"/>
+<text x="400" y="238" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_inm</text>
+<line x1="376" y1="256" x2="394" y2="256" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,256 383.5,253.5 383.5,258.5" fill="#222"/>
+<polygon points="391.5,256 386.5,253.5 386.5,258.5" fill="#222"/>
+<text x="400" y="260" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_op</text>
+<line x1="376" y1="278" x2="394" y2="278" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,278 383.5,275.5 383.5,280.5" fill="#222"/>
+<polygon points="391.5,278 386.5,275.5 386.5,280.5" fill="#222"/>
+<text x="400" y="282" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_om</text>
+<line x1="376" y1="300" x2="394" y2="300" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,300 383.5,297.5 383.5,302.5" fill="#222"/>
+<polygon points="391.5,300 386.5,297.5 386.5,302.5" fill="#222"/>
+<text x="400" y="304" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpwr_lv_int</text>
+<line x1="376" y1="322" x2="394" y2="322" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,322 383.5,319.5 383.5,324.5" fill="#222"/>
+<polygon points="391.5,322 386.5,319.5 386.5,324.5" fill="#222"/>
+<text x="400" y="326" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vdda_q</text>
+<line x1="376" y1="344" x2="394" y2="344" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,344 383.5,341.5 383.5,346.5" fill="#222"/>
+<polygon points="391.5,344 386.5,341.5 386.5,346.5" fill="#222"/>
+<text x="400" y="348" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">VPUMP</text>
+<line x1="376" y1="366" x2="394" y2="366" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,366 383.5,363.5 383.5,368.5" fill="#222"/>
+<polygon points="391.5,366 386.5,363.5 386.5,368.5" fill="#222"/>
+<text x="400" y="370" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vboost</text>
+<line x1="376" y1="388" x2="394" y2="388" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,388 383.5,385.5 383.5,390.5" fill="#222"/>
+<polygon points="391.5,388 386.5,385.5 386.5,390.5" fill="#222"/>
+<text x="400" y="392" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vccd_q</text>
+<line x1="376" y1="410" x2="394" y2="410" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,410 383.5,407.5 383.5,412.5" fill="#222"/>
+<polygon points="391.5,410 386.5,407.5 386.5,412.5" fill="#222"/>
+<text x="400" y="414" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpwr_int</text>
+<line x1="376" y1="432" x2="394" y2="432" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,432 383.5,429.5 383.5,434.5" fill="#222"/>
+<polygon points="391.5,432 386.5,429.5 386.5,434.5" fill="#222"/>
+<text x="400" y="436" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpwrd_int</text>
+<line x1="376" y1="454" x2="394" y2="454" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,454 383.5,451.5 383.5,456.5" fill="#222"/>
+<polygon points="391.5,454 386.5,451.5 386.5,456.5" fill="#222"/>
+<text x="400" y="458" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vsub_vic</text>
+<line x1="376" y1="476" x2="394" y2="476" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,476 383.5,473.5 383.5,478.5" fill="#222"/>
+<polygon points="391.5,476 386.5,473.5 386.5,478.5" fill="#222"/>
+<text x="400" y="480" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vsub_agr</text>
+<line x1="376" y1="498" x2="394" y2="498" stroke="#222" stroke-width="1.25"/>
+<polygon points="378.5,498 383.5,495.5 383.5,500.5" fill="#222"/>
+<polygon points="391.5,498 386.5,495.5 386.5,500.5" fill="#222"/>
+<text x="400" y="502" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibiasin</text>
 <line x1="376" y1="520" x2="394" y2="520" stroke="#222" stroke-width="1.25"/>
+<polygon points="387.5,520 382.5,517.5 382.5,522.5" fill="#222"/>
 <text x="400" y="524" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">test_scanout</text>
 <line x1="376" y1="542" x2="394" y2="542" stroke="#222" stroke-width="1.25"/>
+<polygon points="387.5,542 382.5,539.5 382.5,544.5" fill="#222"/>
 <text x="400" y="546" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">en_csel_dft</text>
 <line x1="376" y1="564" x2="394" y2="564" stroke="#222" stroke-width="1.25"/>
+<polygon points="387.5,564 382.5,561.5 382.5,566.5" fill="#222"/>
 <text x="400" y="568" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">eof</text>
 <line x1="376" y1="586" x2="394" y2="586" stroke="#222" stroke-width="1.25"/>
+<polygon points="387.5,586 382.5,583.5 382.5,588.5" fill="#222"/>
 <text x="400" y="590" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">data_out[11:0]</text>
 <line x1="376" y1="608" x2="394" y2="608" stroke="#222" stroke-width="1.25"/>
+<polygon points="387.5,608 382.5,605.5 382.5,610.5" fill="#222"/>
 <text x="400" y="612" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">dft_enc</text>
 <line x1="376" y1="630" x2="394" y2="630" stroke="#222" stroke-width="1.25"/>
+<polygon points="387.5,630 382.5,627.5 382.5,632.5" fill="#222"/>
 <text x="400" y="634" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">ibias2p5u_out</text>
-<line x1="178" y1="1102" x2="178" y2="1116" stroke="#222" stroke-width="1.25"/>
-<text x="178" y="1130" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vdda</text>
-<line x1="240" y1="1102" x2="240" y2="1116" stroke="#222" stroke-width="1.25"/>
-<text x="240" y="1130" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vgnd</text>
-<line x1="302" y1="1102" x2="302" y2="1116" stroke="#222" stroke-width="1.25"/>
-<text x="302" y="1130" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vssa</text>
-<line x1="364" y1="1102" x2="364" y2="1116" stroke="#222" stroke-width="1.25"/>
-<text x="364" y="1130" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vpwr</text>
+<line x1="178" y1="662" x2="178" y2="676" stroke="#222" stroke-width="1.25"/>
+<text x="178" y="690" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vdda</text>
+<line x1="240" y1="662" x2="240" y2="676" stroke="#222" stroke-width="1.25"/>
+<text x="240" y="690" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vgnd</text>
+<line x1="302" y1="662" x2="302" y2="676" stroke="#222" stroke-width="1.25"/>
+<text x="302" y="690" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vssa</text>
+<line x1="364" y1="662" x2="364" y2="676" stroke="#222" stroke-width="1.25"/>
+<text x="364" y="690" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vpwr</text>
+<rect x="28" y="724" width="10" height="8" fill="#f7f7f7" stroke="#222" stroke-width="1"/>
+<polygon points="25.5,728 20.5,725.5 20.5,730.5" fill="#222"/>
+<text x="54" y="732" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">input</text>
+<rect x="109" y="724" width="10" height="8" fill="#f7f7f7" stroke="#222" stroke-width="1"/>
+<polygon points="128.5,728 123.5,725.5 123.5,730.5" fill="#222"/>
+<text x="135" y="732" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">output</text>
+<rect x="196.2" y="724" width="10" height="8" fill="#f7f7f7" stroke="#222" stroke-width="1"/>
+<polygon points="188.7,728 193.7,725.5 193.7,730.5" fill="#222"/>
+<polygon points="215.7,728 210.7,725.5 210.7,730.5" fill="#222"/>
+<text x="222.2" y="732" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">inout</text>
 </svg>
