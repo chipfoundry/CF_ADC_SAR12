@@ -209,7 +209,9 @@ In OpenLane / LibreLane, add
 
 ## Specifications
 
-Electrical values belong in Liberty. Typical corner
+Customer-facing electrical specifications are in
+[`doc/CF_ADC_SAR12_datasheet.md`](doc/CF_ADC_SAR12_datasheet.md). Electrical
+values belong in Liberty. Typical corner
 `timing/lib/CF_ADC_SAR12_tt_25C_1p8V_3p3V.lib` matches the core abstract pin
 set. The reference-macro Liberty covers 28 of 46 LEF pins; analog trim and
 mux buses `vref[4:0]`, `S_LV[7:0]`, `muxsarref[2:0]`, and `PWR_CTRL_VREF[1:0]`
