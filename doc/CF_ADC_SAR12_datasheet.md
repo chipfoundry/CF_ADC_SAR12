@@ -122,7 +122,6 @@ Input at 10 kHz unless stated.
 | SNR, internal reference, VREF < 2 V, 100 ksps | ≥ 68.0 | 68.4 to 73.9 | ≥ 73.0 | dB | |
 | SNR, VREF ≥ 2 V | ≥ 70.0 | 71.4 to 73.4 | ≥ 73.0 | dB | |
 | ENOB, derived | — | 11.2 to 11.9 | — | bits | Derived from SINAD: (SINAD − 1.76) / 6.02 |
-| SFDR | — | — | — | dB | To be added |
 
 ### Timing
 
