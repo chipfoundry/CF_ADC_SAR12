@@ -40,7 +40,7 @@ internal reference modes, with or without a bypass capacitor.
 |---|---:|---:|---|---|
 | Analog / high-voltage supply (`vdda`) | 1.65 | 5.5 | V | External supply |
 | Core supply (`vccd`; `vpwr` at the wrap) | 1.6 | 1.95 | V | Chip PDN |
-| Pump supply (`VPUMP`) | 4.0 | 5.5 | V | External pump for the sampling switches. See open items |
+| Pump supply (`VPUMP`) | 4.0 | 5.5 | V | External pump for the sampling switches. See open issues |
 | Junction temperature | −40 | 100 | °C | Industrial |
 | Clock frequency, `refclk` | 1.0 | 18.0 | MHz | Maximum 1 Msps at 18 MHz |
 | Clock frequency, internal reference without bypass capacitor | 1.0 | 1.6 | MHz | Limits throughput to about 100 ksps |
@@ -196,11 +196,11 @@ Full pin list, directions, and widths: see the Pin Description in the package
 
 - Hook chip PDN as `vpwr` / `vgnd` in both wrap cells. Route `vdda`, `VPUMP`, and the analog I/O separately as signals.
 - Provide an external pump supply on `VPUMP` at 4.0 to 5.5 V for the sampling switches.
-- `en_pump_lv` controls the internal boost pump, which is separate from `VPUMP`. When set, the internal pump supplies the switch boost voltage. When VDDA is above a threshold between 3 and 4 V, deassert `en_pump_lv` so the boost voltage is driven from VDDA. See open items for linearity at 5 V.
+- `en_pump_lv` controls the internal boost pump, which is separate from `VPUMP`. When set, the internal pump supplies the switch boost voltage. When VDDA is above a threshold between 3 and 4 V, deassert `en_pump_lv` so the boost voltage is driven from VDDA. See open issues for linearity at 5 V.
 - `pumpclk` must be at least `refclk`. The recommended, silicon-proven option is to short `pumpclk` to `refclk`.
 - Use `sar_refs` for the reference, or drive `vrefhi`, `vreflo`, and `refby2` from chip-level references.
 - The bypass capacitor should be 100 nF minimum for internal reference with start-up under 120 µs.
-- The reference buffer must charge a 6.4 pF load to VREF within 40% of the ADC clock period. See open items.
+- The reference buffer must charge a 6.4 pF load to VREF within 40% of the ADC clock period. See open issues.
 - Leave `ibiasin` unconnected.
 
 ## Limitations
@@ -208,12 +208,13 @@ Full pin list, directions, and widths: see the Pin Description in the package
 - Functional simulation uses the ideal quantizer in `verify/beh_model/`. It is not silicon and not SPICE.
 - Liberty is the STA view for `CF_ADC_SAR12`. The reference Liberty covers 28 of 46 LEF pins.
 - The analog trim and mux buses `vref[4:0]`, `S_LV[7:0]`, `muxsarref[2:0]`, and `PWR_CTRL_VREF[1:0]` are not in the reference Liberty.
-- The Liberty files declare `VPUMP` below the 4.0 to 5.5 V operating range, and the two cells use different values. See open items.
+- The Liberty files declare `VPUMP` below the 4.0 to 5.5 V operating range, and the two cells use different values. See open issues.
 - West-edge `CF_ADC_SAR12_sar_refs` controls are narrow (~0.15 to 0.28 µm). OpenLane detailed routing may not find an access point.
 
-## Open Items Before Release
+## Open Issues
 
-Remove this section from the customer version.
+Items under review for this preliminary datasheet. Each will be resolved
+or removed in a later revision.
 
 1. **Liberty pump voltage.** The source specifies the external pump supply `VPUMP` at 4.0 to 5.5 V. The Liberty files, taken unchanged from the source, declare `VPUMP` at 2.8 to 3.7 V in most corners (5.5 V in the reference-macro files at VDDA = 5.5 V). This appears to be the internal boost level used when the model was built, not the operating range. No timing arc depends on `VPUMP`, so STA results are unaffected. Design to the 4.0 to 5.5 V operating condition. A multi-voltage checker may report a mismatch on this pin, which can be waived. To be confirmed before release.
 2. **SFDR.** Not in the source tables. Add a measurement or leave it out.
