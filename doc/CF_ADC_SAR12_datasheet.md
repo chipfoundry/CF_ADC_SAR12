@@ -221,8 +221,7 @@ or removed in a later revision.
 3. **Conversion power.** Derived from simulated rail currents. Confirm against a measured value, or keep the derived label.
 4. **Charge pump: to be released.** The source names the s8pump boost pump as the typical external pump, and it has no public CF cell. The pump voltage and current spec will be released in a later revision.
 5. **Reference settling wording.** The source says the reference buffer settles within 40% of "the ADC clock frequency", and it uses 6 pF where the table uses 6.4 pF. Confirm the intended timing and load.
-6. **Excluded rows.** Production-test limits and DFT-only measurements are excluded. Confirm that exclusion.
-7. **Linearity with the internal boost bypassed at 5 V.** The source reports that bypassing the pump at 5 V degraded linearity on earlier silicon, where the pump enable could not be controlled separately. It expects the cause to be crosstalk and says the `en_pump_lv` option needs to be verified in silicon.
+6. **Linearity with the internal boost bypassed at 5 V.** The source reports that bypassing the pump at 5 V degraded linearity on earlier silicon, where the pump enable could not be controlled separately. It expects the cause to be crosstalk and says the `en_pump_lv` option needs to be verified in silicon.
 
 ## Revision History
 
